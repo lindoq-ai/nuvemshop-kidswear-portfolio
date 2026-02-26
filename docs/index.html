@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Loja Infantil | Nuvemshop Kidswear</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Loja de roupa infantil com experiência de compra lúdica, segura e mobile-first para pais ocupados."
+    />
+    <link rel="stylesheet" href="./styles/base.css" />
+    <link rel="stylesheet" href="./styles/layout.css" />
+    <link rel="stylesheet" href="./styles/components.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="header__topbar">
+        <span class="header__topbar-text">
+          Frete grátis acima de R$ 199 • Troca fácil em até 30 dias
+        </span>
+      </div>
+
+      <div class="header__main">
+        <div class="header__brand">
+          <a href="/" class="header__logo">
+            <span class="header__logo-mark">KIDS</span>
+            <span class="header__logo-text">Nuvemshop</span>
+          </a>
+        </div>
+
+        <button
+          class="header__menu-toggle"
+          aria-label="Abrir menu"
+          aria-expanded="false"
+          aria-controls="main-nav"
+        >
+          ☰
+        </button>
+
+        <nav id="main-nav" class="nav" aria-label="Navegação principal">
+          <ul class="nav__list">
+            <li><a href="#" class="nav__link">Baby (0–2)</a></li>
+            <li><a href="#" class="nav__link">Kids (3–8)</a></li>
+            <li><a href="#" class="nav__link">Pré-teen (9–12)</a></li>
+            <li><a href="#" class="nav__link">Promoções</a></li>
+            <li><a href="#" class="nav__link">Coleções</a></li>
+          </ul>
+        </nav>
+
+        <div class="header__actions">
+          <button class="header__icon-button" aria-label="Buscar produtos">
+            🔍
+          </button>
+          <button
+            class="header__icon-button header__icon-button--cart"
+            aria-label="Abrir carrinho"
+            data-mini-cart-toggle
+          >
+            🛒
+            <span class="header__cart-count" aria-hidden="true">2</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="main">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero__content">
+          <h1 id="hero-title" class="hero__title">
+            Roupa infantil confortável, segura e cheia de fantasia.
+          </h1>
+          <p class="hero__subtitle">
+            Coleções pensadas para acompanhar cada fase da infância, com tecidos
+            macios, cores lúdicas e muito cuidado em cada detalhe.
+          </p>
+          <div class="hero__actions">
+            <a href="#" class="btn btn--primary">Ver nova coleção</a>
+            <a href="#" class="btn btn--ghost">Ver promoções</a>
+          </div>
+          <ul class="hero__badges" aria-label="Benefícios da loja">
+            <li>✨ Peças selecionadas por faixa etária</li>
+            <li>🔒 Checkout 100% seguro</li>
+            <li>🚚 Entrega rápida para todo o Brasil</li>
+          </ul>
+        </div>
+        <div class="hero__media" aria-hidden="true">
+          <div class="hero__image-placeholder">
+            Banner coleção “Mundo dos Sonhos”
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--light" aria-labelledby="categories-title">
+        <div class="section__header">
+          <h2 id="categories-title" class="section__title">
+            Compre por faixa etária
+          </h2>
+          <p class="section__subtitle">
+            Encontre rapidamente o que seu pequeno precisa, do RN aos 12 anos.
+          </p>
+        </div>
+        <div class="category-grid">
+          <a href="#" class="category-card">
+            <h3 class="category-card__title">Baby • 0–2 anos</h3>
+            <p class="category-card__text">Bodies, macacões e conjuntos.</p>
+          </a>
+
+          <a href="#" class="category-card">
+            <h3 class="category-card__title">Kids • 3–8 anos</h3>
+            <p class="category-card__text">Camisetas, vestidos e calças.</p>
+          </a>
+
+          <a href="#" class="category-card">
+            <h3 class="category-card__title">Pré-teen • 9–12 anos</h3>
+            <p class="category-card__text">
+              Looks estilosos para a pré-adolescência.
+            </p>
+          </a>
+
+          <a href="#" class="category-card category-card--accent">
+            <h3 class="category-card__title">Linha unissex</h3>
+            <p class="category-card__text">
+              Peças neutras, confortáveis e cheias de personalidade.
+            </p>
+          </a>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="featured-title">
+        <div class="section__header">
+          <h2 id="featured-title" class="section__title">Novidades e favoritos</h2>
+          <p class="section__subtitle">
+            Seleção de peças mais amadas pelos pais e crianças.
+          </p>
+        </div>
+
+        <div class="product-grid" aria-label="Produtos em destaque">
+          <article class="product-card">
+            <a href="#" class="product-card__image-link">
+              <div class="product-card__image-placeholder">
+                Foto do produto
+              </div>
+              <span class="product-card__badge product-card__badge--new">
+                Novo
+              </span>
+            </a>
+            <div class="product-card__info">
+              <h3 class="product-card__name">
+                Macacão em algodão orgânico
+              </h3>
+              <p class="product-card__price">
+                R$ 129,90
+                <span class="product-card__price--old">R$ 159,90</span>
+              </p>
+              <p class="product-card__sizes">Tamanhos: RN, 3M, 6M, 9M</p>
+              <button class="btn btn--secondary btn--full" type="button">
+                Adicionar ao carrinho
+              </button>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <a href="#" class="product-card__image-link">
+              <div class="product-card__image-placeholder">
+                Foto do produto
+              </div>
+              <span class="product-card__badge product-card__badge--promo">
+                -20%
+              </span>
+            </a>
+            <div class="product-card__info">
+              <h3 class="product-card__name">
+                Vestido “Noite de Estrelas”
+              </h3>
+              <p class="product-card__price">
+                R$ 159,90
+                <span class="product-card__price--old">R$ 199,90</span>
+              </p>
+              <p class="product-card__sizes">Tamanhos: 2, 4, 6, 8</p>
+              <button class="btn btn--secondary btn--full" type="button">
+                Adicionar ao carrinho
+              </button>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <a href="#" class="product-card__image-link">
+              <div class="product-card__image-placeholder">
+                Foto do produto
+              </div>
+            </a>
+            <div class="product-card__info">
+              <h3 class="product-card__name">
+                Conjunto comfy de moletom
+              </h3>
+              <p class="product-card__price">R$ 189,90</p>
+              <p class="product-card__sizes">Tamanhos: 4, 6, 8, 10</p>
+              <button class="btn btn--secondary btn--full" type="button">
+                Adicionar ao carrinho
+              </button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section section--trust" aria-labelledby="trust-title">
+        <div class="section__header">
+          <h2 id="trust-title" class="section__title">
+            Pensado para pais que buscam confiança
+          </h2>
+        </div>
+
+        <div class="trust-grid">
+          <article class="trust-card">
+            <h3 class="trust-card__title">Qualidade e conforto</h3>
+            <p class="trust-card__text">
+              Tecidos macios, respiráveis e seguros para a pele sensível dos
+              bebês.
+            </p>
+          </article>
+
+          <article class="trust-card">
+            <h3 class="trust-card__title">Checkout seguro</h3>
+            <p class="trust-card__text">
+              Pagamentos protegidos, certificados de segurança e parceiros
+              confiáveis.
+            </p>
+          </article>
+
+          <article class="trust-card">
+            <h3 class="trust-card__title">Troca sem complicação</h3>
+            <p class="trust-card__text">
+              Política de troca clara, prazos honestos e suporte atencioso.
+            </p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer__top">
+        <section class="footer__section" aria-label="Atendimento">
+          <h2 class="footer__title">Atendimento</h2>
+          <ul class="footer__list">
+            <li><a href="#">Central de ajuda</a></li>
+            <li><a href="#">Política de trocas e devoluções</a></li>
+            <li><a href="#">Prazos e fretes</a></li>
+          </ul>
+        </section>
+
+        <section class="footer__section" aria-label="Sobre a marca">
+          <h2 class="footer__title">Sobre nós</h2>
+          <ul class="footer__list">
+            <li><a href="#">Nossa história</a></li>
+            <li><a href="#">Sustentabilidade</a></li>
+          </ul>
+        </section>
+
+        <section class="footer__section" aria-label="Newsletter">
+          <h2 class="footer__title">Receba novidades</h2>
+          <form class="footer__form">
+            <label class="footer__label" for="newsletter-email">
+              E-mail
+            </label>
+            <div class="footer__input-group">
+              <input
+                id="newsletter-email"
+                type="email"
+                class="footer__input"
+                placeholder="seuemail@exemplo.com"
+                required
+              />
+              <button type="submit" class="btn btn--primary">
+                Assinar
+              </button>
+            </div>
+          </form>
+        </section>
+      </div>
+
+      <div class="footer__bottom">
+        <p class="footer__copy">
+          © 2026 Nuvemshop Kidswear — Este é um projeto de portfólio.
+        </p>
+      </div>
+    </footer>
+
+    <aside
+      class="mini-cart"
+      aria-label="Carrinho"
+      aria-hidden="true"
+      data-mini-cart
+    >
+      <div class="mini-cart__header">
+        <h2 class="mini-cart__title">Seu carrinho</h2>
+        <button
+          class="mini-cart__close"
+          type="button"
+          aria-label="Fechar carrinho"
+          data-mini-cart-close
+        >
+          ×
+        </button>
+      </div>
+      <div class="mini-cart__body">
+        <p class="mini-cart__empty">
+          Seu carrinho está vazio. Que tal começar pela nova coleção?
+        </p>
+      </div>
+      <div class="mini-cart__footer">
+        <button class="btn btn--secondary btn--full" type="button">
+          Ver carrinho completo
+        </button>
+      </div>
+    </aside>
+
+    <script src="./js/main.js"></script>
+    <script src="./js/mini-cart.js"></script>
+  </body>
+</html>
+
